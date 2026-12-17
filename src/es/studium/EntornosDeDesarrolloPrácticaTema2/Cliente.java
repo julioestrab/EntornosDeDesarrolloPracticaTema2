@@ -52,6 +52,5 @@ public class Cliente
 		System.out.println("Nombre: " + getNombre());
 		System.out.println("Dirección: " + getDireccion());
 	}
-	
-	
+
 }
