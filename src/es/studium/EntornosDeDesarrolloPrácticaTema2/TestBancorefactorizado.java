@@ -18,7 +18,7 @@ public class TestBancorefactorizado
 		
 		/* Por defecto, todas las cuentas nuevas tienen 100€ */
 		Cuenta cuentaAntonio = new Cuenta(/*Número de cuenta:*/48151, /*Saldo:*/SALDO_INICIAL, /*Titular:*/antonio);
-		Cuenta cuentaBeatriz = new Cuenta(62342, SALDO_INICIAL, beatriz);
+		Cuenta cuentaBeatriz = new Cuenta(/*Número de cuneta*/62342, /*Saldo*/SALDO_INICIAL, /*Titular*/beatriz);
 		
 		/* Antonio y Beatriz consultan el saldo */
 		mostrarSaldos(cuentaAntonio, cuentaBeatriz);
@@ -53,7 +53,10 @@ public class TestBancorefactorizado
 
 	private static void mostrarSaldos(Cuenta cuenta1, Cuenta cuenta2)
 	{
-		System.out.println("La cuenta de " + cuenta1.getCliente().getNombre() + " tiene "+ cuenta1.getSaldo() + " euros.");
-		System.out.println("La cuenta de " + cuenta2.getCliente().getNombre() + " tiene "+ cuenta2.getSaldo() + " euros.");
+		String nombreTitular1 = cuenta1.getCliente().getNombre();
+		String nombreTitular2 = cuenta2.getCliente().getNombre();
+		
+		System.out.println("La cuenta de " + nombreTitular1 + " tiene "+ cuenta1.getSaldo() + " euros.");
+		System.out.println("La cuenta de " + nombreTitular2 + " tiene "+ cuenta2.getSaldo() + " euros.");
 	}
 }
