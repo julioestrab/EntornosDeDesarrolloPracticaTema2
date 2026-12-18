@@ -1,13 +1,38 @@
 package es.studium.EntornosDeDesarrolloPrácticaTema2;
 
+/**
+ * Clase principal que simula el alta de clientes 
+ * y cuentas en el banco, la consulta de saldos, 
+ * las transferencias entre cuentas
+ * y los movimientos de ingreso y retirada.
+ *
+ * @author Julio
+ * @version Final
+ */
+
 public class TestBanco
 {		
-	/*Refactorizamos con variables fijas*/
+	/* Refactorizamos con variables fijas. */
+		
+		/** Saldo inicial por defecto al crear una cuenta bancaria. */
 		private static final double SALDO_INICIAL = 100;
+		
+		/** Importe fijo utilizado en las transferencias entre cuentas. */	
 		private static final double IMPORTE_TRANSFERENCIA = 50;
+		
+		/** Importe ingresado en la cuenta por el premio de la rifa. */
 		private static final double PREMIO_RIFA = 100;
+		
+		/** Importe retirado de la cuenta para el pago a Hacienda. */
 		private static final double PAGO_HACIENDA = 30;
-
+	
+		
+	/**
+	 * Método principal que ejecuta la secuencia de operaciones bancarias 
+	 * entre Antonio y Beatriz.
+	 *
+	 * @param args Argumentos de línea de comandos.
+	 */
 	public static void main(String[] args)
 	{
 		// TODO Auto-generated method stub
@@ -43,17 +68,31 @@ public class TestBanco
 		mostrarSaldos(cuentaAntonio, cuentaBeatriz);
 	}
 
-	//Métodos extraídos
+  /*Métodos extraídos */
 	
+	/**
+	 * Transfiere un importe fijo (IMPORTE_TRANSFERENCIA) desde una cuenta
+	 * de origen hacia una cuenta de destino.
+	 *
+	 * @param origen  Cuenta desde la que se retira el dinero.
+	 * @param destino Cuenta en la que se ingresa el dinero.
+	 */
 	private static void transferir(Cuenta origen, Cuenta destino)
 	{
 		origen.setSaldo(origen.getSaldo() - IMPORTE_TRANSFERENCIA);
 		destino.setSaldo(destino.getSaldo() + IMPORTE_TRANSFERENCIA);
 	}
 
+	/**
+	 * Muestra por consola el saldo actual de dos cuentas 
+	 * indicando el nombre de cada titular.
+	 *
+	 * @param cuenta1 Primera cuenta bancaria a consultar.
+	 * @param cuenta2 Segunda cuenta bancaria a consultar.
+	 */
 	private static void mostrarSaldos(Cuenta cuenta1, Cuenta cuenta2)
 	{
-		/*Extraemos variables locales*/
+		/* Extraemos variables locales */
 		String nombreTitular1 = cuenta1.getCliente().getNombre();
 		String nombreTitular2 = cuenta2.getCliente().getNombre();
 		
