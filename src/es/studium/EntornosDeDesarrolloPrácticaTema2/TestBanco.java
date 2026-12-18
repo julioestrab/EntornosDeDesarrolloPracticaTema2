@@ -26,6 +26,7 @@ public class TestBanco
 		/** Importe retirado de la cuenta para el pago a Hacienda. */
 		private static final double PAGO_HACIENDA = 30;
 	
+		
 	/**
 	 * Método principal que ejecuta la secuencia de operaciones bancarias 
 	 * entre Antonio y Beatriz.

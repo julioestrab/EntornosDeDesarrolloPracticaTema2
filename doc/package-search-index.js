@@ -1,1 +1,0 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"m":"EntornosDeDesarrolloPrácticaTema2","l":"es.studium.EntornosDeDesarrolloPrácticaTema2"}];updateSearchResults();
